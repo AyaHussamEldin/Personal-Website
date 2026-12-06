@@ -920,6 +920,7 @@ footer.site-footer{
     <p class="section-sub">Across robotics, autonomy, structures, and manufacturing — built, tested, and validated end to end.</p>
     <div class="filters">
       <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="fluid">Fluid Dynamics</button>
       <button class="filter-btn" data-filter="aero">Aerodynamics &amp; CFD</button>
       <button class="filter-btn" data-filter="robotics">Robotics &amp; Controls</button>
       <button class="filter-btn" data-filter="structures">Structures &amp; Vehicles</button>
@@ -927,6 +928,17 @@ footer.site-footer{
     </div>
     <div class="card-grid" id="projectsGrid">
 
+      <div class="card project-card" data-cat="fluid" id="stratified-couette">
+        <div class="card-img gallery-trigger" onclick='openGallery(["images/Tur1.png","images/Tur2.png","images/Tur3.png"], "DNS of Thermally Stratified Turbulent Channel Flow")'><img src="images/Tur1.png" alt="DNS of thermally stratified turbulent channel flow"><span class="img-count">1 / 4</span></div>
+        <div class="card-body">  
+        <div class="tag-eyebrow">Fluid Dynamics · DNS · Master's Thesis</div>
+          <h3>Turbulence Collapse and Regeneration in Stratified Couette Flow</h3>
+          <p>Investigating turbulence collapse and regeneration in stably stratified plane Couette flow using direct numerical simulations (DNS). Comparing fixed-temperature (Dirichlet) and fixed-heat-flux (Neumann) boundary conditions to understand their effects on turbulent transport, flow stability, and hysteresis, with relevance to cryogenic propellant management.</p>
+          <div class="impact">→ Thermal boundary conditions, hysteresis, and turbulence regeneration</div>
+          <div class="meta-line">Advisor: Prof. Perry Johnson · UC Irvine · Ongoing M.S. Research</div>
+        </div>
+      </div>
+      
 <div class="card project-card" data-cat="manufacturing">
   <div class="card-img gallery-trigger" onclick='openGallery(["images/1.jpg","images/2.jpg", "images/3.jpg", "images/3.png", "images/4.png", "images/5.png"], "SolidWorks Part Design for CNC")'><img src="images/1.jpg" alt="SolidWorks Part Design for CNC "><span class="img-count">1 / 6</span></div>
   <div class="card-body">
