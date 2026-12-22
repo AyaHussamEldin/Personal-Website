@@ -626,7 +626,39 @@ footer.site-footer{
   #jotform-wrap{width:100%;}
   #jotform-wrap iframe{width:100% !important;border:none;}
 </style>
-  
+  .aviation-badge {
+  position: absolute;
+  top: 80px;
+  left: 5vw;
+  width: 140px;
+  max-width: 22vw;
+  height: auto;
+  z-index: 3;
+}
+
+/* الموبايل */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+    height: auto;
+    min-height: 100svh;
+    padding: 100px 5vw 50px;
+  }
+
+  .hero-inner {
+    width: 100%;
+  }
+
+  .aviation-badge {
+    position: relative;
+    inset: auto;
+    width: 100px;
+    max-width: 100%;
+  }
+}
 </head>
 <body>
 
@@ -654,6 +686,11 @@ footer.site-footer{
       <source src="images/cover.mp4" type="video/mp4">
     </video>
     <div class="hero-overlay"></div>
+<img
+  class="aviation-badge"
+  src="images/20TWENTIES_winner_badge.png"
+  alt="Aviation Week 20 Twenties Winner — Class of 2027"
+>
     <div class="hero-inner">
       <h1>Aya Mohamed</h1>
       <p class="subtitle">Mechanical &amp; Aerospace Engineering</p>
@@ -680,8 +717,8 @@ footer.site-footer{
   <div class="stats-band">
     <div class="stat"><div class="num" data-target="3" data-suffix="+">0</div><div class="lab">Years Engineering</div></div>
     <div class="stat"><div class="num" data-target="20" data-suffix="+">0</div><div class="lab">Major Projects</div></div>
-    <div class="stat"><div class="num" data-target="18" data-suffix="">0</div><div class="lab">Awards &amp; Competitions</div></div>
-    <div class="stat"><div class="num" data-target="40000" data-prefix="$" data-suffix="">0</div><div class="lab">Scholarships &amp; Awards</div></div>
+    <div class="stat"><div class="num" data-target="19" data-suffix="">0</div><div class="lab">Awards &amp; Competitions</div></div>
+    <div class="stat"><div class="num" data-target="68000" data-prefix="$" data-suffix="">0</div><div class="lab">Scholarships &amp; Awards</div></div>
   </div>
 
   <!-- EDUCATION -->
