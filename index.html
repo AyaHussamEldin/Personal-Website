@@ -626,6 +626,24 @@ footer.site-footer{
   #jotform-wrap{width:100%;}
   #jotform-wrap iframe{width:100% !important;border:none;}
 </style>
+<style>
+@media (max-width: 900px) {
+  #top.hero {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 24px !important;
+  }
+
+  #top > img[src="images/20TWENTIES_winner_badge.png"] {
+    position: relative !important;
+    inset: auto !important;
+    width: 110px !important;
+    max-width: 100% !important;
+    height: auto !important;
+    flex-shrink: 0;
+  }
+}
+</style>
 </head>
 <body>
 
@@ -654,10 +672,9 @@ footer.site-footer{
     </video>
     <div class="hero-overlay"></div>
 <img
+  class="aviation-badge"
   src="images/20TWENTIES_winner_badge.png"
   alt="Aviation Week 20 Twenties Winner — Class of 2027"
-  style="position:absolute; top:90px; left:5vw; right:auto;
-         width:140px; max-width:22vw; height:auto; z-index:3;"
 >
     <div class="hero-inner">
       <h1>Aya Mohamed</h1>
